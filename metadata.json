@@ -1,0 +1,6 @@
+{
+  "name": "AI Notes Summarizer",
+  "description": "Summarize lecture notes, PDFs, or study materials instantly with customizable length, language options, smart bullet points, and keyword extraction.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
